@@ -1,0 +1,2952 @@
+
+        body {
+            margin: 0px;
+            padding: 0px;
+            font-family: Inter, -apple-system, Helvetica, Arial, sans-serif;
+            background-color: #f1f2f4;
+            color: #272019;
+        }
+
+
+
+        /*this is index page*/
+        .index_page {
+            float: left;
+            width: 100%;
+            height: 400px;
+        }
+
+        li::marker {
+            color: #c4c1c0;
+        }
+
+        /*this is nav bar*/
+        .nav_bar {
+            float: left;
+            height: 65px;
+            width: 100%;
+            background-color: #ffffff;
+        }
+
+        .logo_box {
+            float: left;
+            margin: 10px 0px 10px 55px;
+            width: 160px;
+            height: 35px;
+            font-style: italic;
+        }
+
+        .logo_img {
+            float: left;
+            height: 45px;
+            width: 160px;
+        }
+
+        .srch_img {
+            float: left;
+            margin: 7px 0px 7px 10px;
+        }
+
+        .nav_srchbox {
+            float: left;
+            width: 700px;
+            height: 40px;
+            margin: 13px 0px 13px 11.5px;
+            background-color: #f1f5ff;
+            border-radius: 5px;
+        }
+
+        .nav_srchbox_text {
+            float: left;
+            width: 300px;
+            margin: 11px 210px 11px 15px;
+            font-size: 14px;
+            color: #808080;
+            font-weight: lighter;
+        }
+
+        .nav_login {
+            float: left;
+            margin: 15px 0px 15px 35px;
+            width: 96px;
+            height: 35px;
+        }
+
+        .nav_ulogin_icon {
+            float: left;
+            margin: 7px 10px 7px 0px;
+        }
+
+        .nav_down_icon {
+            float: left;
+            margin: 12px 0px;
+        }
+
+        .navl_tex {
+            float: left;
+            margin: 8px 10px 8px 0px;
+
+        }
+
+        .nav_cart {
+            float: left;
+            margin: 15px 0px 15px 50px;
+            width: 65px;
+            height: 35px;
+        }
+
+        .nav_cart_icon {
+            float: left;
+            margin: 7px 10px 7px 0px;
+        }
+
+        .nav_cart_text {
+            float: left;
+            margin: 8px 0px 8px 0px;
+        }
+
+        .nav_bcmsellr {
+            float: left;
+            margin: 15px 0px 15px 50px;
+            width: 152px;
+            height: 35px;
+        }
+
+        .nav_bcmslr_text {
+            float: left;
+            margin: 8px 0px 8px 0px;
+        }
+
+        .nav_seller_icon {
+            float: left;
+            margin: 6px 10px 6px 0px;
+        }
+
+        .nav_dots {
+            float: left;
+            margin: 16px 50px;
+        }
+
+
+        /*this is collection box*/
+
+        .collection_box {
+            float: left;
+            margin: 10px 15px 10px 15px;
+            width: 1506px;
+            height: 130px;
+            background-color: white;
+        }
+
+        .collection_box1 {
+            float: left;
+            margin: 10px 0px 10px 430px;
+            width: 150px;
+            height: 110px;
+        }
+
+        .collection_box2,
+        .collection_box3,
+        .collection_box4 {
+            float: left;
+            margin: 10px 0px 10px 15px;
+            width: 150px;
+            height: 110px;
+        }
+
+        .collection_box4 {
+            margin-right: 430px;
+        }
+
+        .mob_img,
+        .fashion_img,
+        .elctrnics_img,
+        .furniture_img {
+            margin: 10px 42px 8px 42px;
+        }
+
+        .clb1_text,
+        .clb2_text,
+        .clb3_text,
+        .clb4_text {
+            margin: 0px;
+            background-color: white;
+            border: 0px;
+        }
+
+        /*this is fashion collection*/
+        .fashion_cllctn {
+            display: none;
+            float: left;
+            width: 183px;
+            height: 75px;
+            margin: 0px 50px 10px 37rem;
+            background-color: white;
+            text-align: center;
+        }
+
+        .fcllctn_text1,
+        .fcllctn_text2 {
+            float: left;
+            width: 50px;
+            height: 18px;
+            margin: 23px 0px 23px 19px;
+            padding: 6px 0px;
+            background-color: #2a55e4;
+            color: white;
+            border-radius: 2px;
+        }
+
+        .fcllctn_text2 {
+            width: 75px;
+        }
+
+        /*this is mobile page*/
+        .mobiles_page {
+            display: none;
+            float: left;
+            width: 100%;
+            height: 776px;
+        }
+
+        /*this is nav bar*/
+        .mp_nav_bar {
+            float: left;
+            height: 57px;
+            width: 100%;
+            background-color: #2873f0;
+            box-shadow: 0px 3px 0px -0.5px #d2d4d5;
+        }
+
+        .mp_logo_box {
+            float: left;
+            margin: 10px 0px 10px 198px;
+            width: 77px;
+            height: 35px;
+            font-style: italic;
+        }
+
+        .mp_logo_img {
+            float: left;
+            height: 21.5px;
+            width: 75.5px;
+        }
+
+        .mp_logo_text1 {
+            float: left;
+            height: 11px;
+            margin: 0px 0px;
+            font-size: 11px;
+            color: #f2f3f7;
+        }
+
+        .mp_logo_text2 {
+            float: left;
+            margin: 0px 2px;
+            font-weight: 600;
+            font-size: 11px;
+            color: #e5d71b;
+        }
+
+        .mp_logo_plus_img {
+            float: left;
+            width: 10px;
+            margin: 0px 0px 1px 0px;
+        }
+
+        .mp_nav_srchbox {
+            float: left;
+            width: 564px;
+            height: 36px;
+            margin: 10px 0px 10px 10.5px;
+            background-color: #f1f5ff;
+            border-radius: 1.5px;
+            box-shadow: 0px 1px 1px 1px #2468d7;
+        }
+
+        .mp_nav_srchbox_text {
+            float: left;
+            width: 300px;
+            margin: 9.5px 192px 9.5px 15px;
+            font-size: 14px;
+            color: #808080;
+            font-weight: lighter;
+        }
+
+        .mp_srch_icon {
+            float: left;
+            margin: 8px 13px 7px 23.5px;
+        }
+
+        .mp_nav_login {
+            float: left;
+            margin: 13px 0px 13px 37.5px;
+            width: 122.5px;
+            height: 30px;
+            background-color: white;
+            border-radius: 2px;
+            font-size: 15px;
+            box-shadow: 0px 0px 0px 1px #4a7fd4;
+        }
+
+        .mp_navl_tex {
+            float: left;
+            margin: 6.5px 41px 6.5px;
+            color: #2873f0;
+            font-weight: 600;
+
+        }
+
+        .mp_nav_bcmsellr {
+            float: left;
+            margin: 13px 0px 13px 40px;
+            width: 135px;
+            height: 30px;
+        }
+
+        .mp_nav_bcmslr_text {
+            float: left;
+            margin: 7px 0px 7px 0px;
+            color: white;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .mp_nav_more {
+            float: left;
+            margin: 12px 0px 14px 9.5px;
+            width: 70px;
+            height: 30px;
+        }
+
+        .mp_nav_more_text {
+            float: left;
+            margin: 8px 17px 8px;
+            color: white;
+            font-weight: 600;
+        }
+
+        .mp_nav_cart {
+            float: left;
+            margin: 16px 0px 16px 37px;
+            width: 65px;
+            height: 25px;
+        }
+
+        .cart_icon {
+            float: left;
+            margin: 4px 9px 4px 0px;
+        }
+
+        .mp_nav_cart_text {
+            float: left;
+            margin: 4px 0px 4px 0px;
+            color: white;
+            font-weight: 600;
+        }
+
+        /*this is mobile box*/
+        .mobile_box {
+            display: none;
+            float: left;
+            width: 77rem;
+            height: 855px;
+            outline: 1px solid #eff1f4;
+            margin: 10px 9rem 10px;
+            background-color: white;
+        }
+
+        /*this is mobile box 1*/
+        .mobile_box1 {
+            float: left;
+            width: 77rem;
+            height: 285px;
+            outline: 1px solid #eff1f4;
+        }
+
+        /*this is left side of mob box1*/
+        .mobile_box1_lside {
+            float: left;
+            width: 235px;
+            height: 270px;
+        }
+
+        .mob1_img_box {
+            float: left;
+            margin: 15px 0px;
+            width: 235px;
+            height: 215px;
+        }
+
+        .bestseller {
+            position: absolute;
+            width: 80px;
+            height: 15px;
+            background-color: #009f98;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 3px;
+            text-align: center;
+            padding: 3px;
+            margin: 0px 8px;
+        }
+
+        .mob1_img {
+            float: left;
+            margin: 8px 14px 8px 47px;
+            width: 150px;
+            height: 200px;
+        }
+
+        .mob1_like_icon {
+            float: left;
+        }
+
+        .mob1_compare {
+            float: left;
+            margin: 0px 0px 0px 20px;
+            height: 15px;
+            width: 115px;
+        }
+
+        .mob1_tick_box {
+            float: left;
+            outline: 1px solid #c9c9c9;
+            height: 15px;
+            width: 15px;
+        }
+
+        .mob1_compare_text {
+            float: left;
+            margin: 1px 7px;
+            font-size: 12px;
+        }
+
+        /*this is right side of mob box1*/
+        .mobile_box1_rside {
+            float: left;
+            width: 600px;
+            height: 270px;
+        }
+
+        .mob1_head {
+            float: left;
+            font-weight: 600;
+            margin: 15px 0px 5px 10px;
+        }
+
+        .mob1_rating_box {
+            float: left;
+            margin: 0px 250px 0px 10px;
+            width: 250px;
+            height: 18px;
+        }
+
+        .mob1_rstar {
+            float: left;
+            background-color: #388e3d;
+            width: 39.5px;
+            height: 18px;
+            border-radius: 3px;
+            margin: 0px 10px 0px 0px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .mob1_rstar_word {
+            float: left;
+
+            margin: 2px 2px 2px 5px;
+        }
+
+        .mob1_rstar_icon {
+            float: left;
+            margin: 4px 1px 4px 1px;
+            width: 10px;
+        }
+
+        .mob1_rwords {
+            float: left;
+            margin: 2px 0px 2px 0px;
+            font-size: 12.5px;
+            color: #949591;
+            font-weight: 600;
+        }
+
+        /*this is detail box*/
+        .mob1_list {
+            float: left;
+            margin: 10px 10px 10px 10px;
+            width: 360px;
+            height: 300px;
+            font-size: 12.5px;
+
+            padding: 0px 0px 0px 14px;
+            line-height: 1.5;
+            font-size: 13px;
+        }
+
+        /*this is price box*/
+
+        .mobile1_box_price {
+            float: left;
+            margin: 15px 0px;
+            height: 215px;
+            width: 175px;
+        }
+
+        .mob1_bp_b1 {
+            float: left;
+            height: 30px;
+            width: 175px;
+        }
+
+        .mob1_bp_b1_price {
+            float: left;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        .mob1_bp_b1_ficon {
+            float: left;
+            margin: 0px 10px;
+        }
+
+        .mob1_bp_dicsp {
+            float: left;
+            font-size: 14px;
+            text-decoration: line-through;
+            color: #9ba0a3;
+        }
+
+        .mob1_bp_dics {
+            float: left;
+            font-size: 14px;
+            margin: 0px 5px;
+            color: #388d3d;
+        }
+
+        /*this is mobile box 2*/
+        .mobile_box2 {
+            float: left;
+            width: 77rem;
+            height: 285px;
+            outline: 1px solid #eff1f4;
+        }
+
+        /*this is left side of mob box2*/
+        .mobile_box2_lside {
+            float: left;
+            width: 235px;
+            height: 270px;
+        }
+
+        .mob2_img_box {
+            float: left;
+            margin: 15px 0px;
+            width: 235px;
+            height: 215px;
+        }
+
+        .mob2_img {
+            float: left;
+            margin: 8px 14px 8px 47px;
+            width: 150px;
+            height: 200px;
+        }
+
+        .mob2_like_icon {
+            float: left;
+        }
+
+        .mob2_compare {
+            float: left;
+            margin: 0px 0px 0px 20px;
+            height: 15px;
+            width: 115px;
+        }
+
+        .mob2_tick_box {
+            float: left;
+            outline: 1px solid #c9c9c9;
+            height: 15px;
+            width: 15px;
+        }
+
+        .mob2_compare_text {
+            float: left;
+            margin: 1px 7px;
+            font-size: 12px;
+        }
+
+        /*this is right side of mob box1*/
+        .mobile_box2_rside {
+            float: left;
+            width: 600px;
+            height: 270px;
+        }
+
+        .mob2_head {
+            float: left;
+            font-weight: 600;
+            margin: 15px 0px 5px 10px;
+        }
+
+        .mob2_rating_box {
+            float: left;
+            margin: 0px 250px 0px 10px;
+            width: 250px;
+            height: 18px;
+        }
+
+        .mob2_rstar {
+            float: left;
+            background-color: #388e3d;
+            width: 39.5px;
+            height: 18px;
+            border-radius: 3px;
+            margin: 0px 10px 0px 0px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .mob2_rstar_word {
+            float: left;
+
+            margin: 2px 2px 2px 5px;
+        }
+
+        .mob2_rstar_icon {
+            float: left;
+            margin: 4px 1px 4px 1px;
+            width: 10px;
+        }
+
+        .mob2_rwords {
+            float: left;
+            margin: 2px 0px 2px 0px;
+            font-size: 12.5px;
+            color: #949591;
+            font-weight: 600;
+        }
+
+        /*this is detail box*/
+        .mob2_list {
+            float: left;
+            margin: 10px 10px 10px 10px;
+            width: 360px;
+            height: 300px;
+            font-size: 12.5px;
+
+            padding: 0px 0px 0px 14px;
+            line-height: 1.5;
+            font-size: 13px;
+        }
+
+        /*this is price box*/
+
+        .mobile2_box_price {
+            float: left;
+            margin: 15px 0px;
+            height: 215px;
+            width: 175px;
+        }
+
+        .mob2_bp_b1 {
+            float: left;
+            height: 30px;
+            width: 175px;
+        }
+
+        .mob2_bp_b1_price {
+            float: left;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        .mob2_bp_b1_ficon {
+            float: left;
+            margin: 0px 10px;
+        }
+
+        .mob2_bp_dicsp {
+            float: left;
+            font-size: 14px;
+            text-decoration: line-through;
+            color: #9ba0a3;
+        }
+
+        .mob2_bp_dics {
+            float: left;
+            font-size: 14px;
+            margin: 0px 5px;
+            color: #388d3d;
+        }
+
+
+        /*this is mobile box 3*/
+        .mobile_box3 {
+            float: left;
+            width: 77rem;
+            height: 285px;
+            outline: 1px solid #eff1f4;
+        }
+
+        /*this is left side of mob box3*/
+        .mobile_box3_lside {
+            float: left;
+            width: 235px;
+            height: 270px;
+        }
+
+        .mob3_img_box {
+            float: left;
+            margin: 15px 0px;
+            width: 235px;
+            height: 215px;
+        }
+
+        .bestseller {
+            position: absolute;
+            width: 80px;
+            height: 15px;
+            background-color: #009f98;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 3px;
+            text-align: center;
+            padding: 3px;
+            margin: 0px 8px;
+        }
+
+        .mob3_img {
+            float: left;
+            margin: 8px 14px 8px 47px;
+            width: 150px;
+            height: 200px;
+        }
+
+        .mob3_like_icon {
+            float: left;
+        }
+
+        .mob3_compare {
+            float: left;
+            margin: 0px 0px 0px 20px;
+            height: 15px;
+            width: 115px;
+        }
+
+        .mob3_tick_box {
+            float: left;
+            outline: 1px solid #c9c9c9;
+            height: 15px;
+            width: 15px;
+        }
+
+        .mob3_compare_text {
+            float: left;
+            margin: 1px 7px;
+            font-size: 12px;
+        }
+
+        /*this is right side of mob box3*/
+        .mobile_box3_rside {
+            float: left;
+            width: 600px;
+            height: 270px;
+        }
+
+        .mob3_head {
+            float: left;
+            font-weight: 600;
+            margin: 15px 0px 5px 10px;
+        }
+
+        .mob3_rating_box {
+            float: left;
+            margin: 0px 250px 0px 10px;
+            width: 250px;
+            height: 18px;
+        }
+
+        .mob3_rstar {
+            float: left;
+            background-color: #388e3d;
+            width: 39.5px;
+            height: 18px;
+            border-radius: 3px;
+            margin: 0px 10px 0px 0px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .mob3_rstar_word {
+            float: left;
+
+            margin: 2px 2px 2px 5px;
+        }
+
+        .mob3_rstar_icon {
+            float: left;
+            margin: 4px 1px 4px 1px;
+            width: 10px;
+        }
+
+        .mob3_rwords {
+            float: left;
+            margin: 2px 0px 2px 0px;
+            font-size: 12.5px;
+            color: #949591;
+            font-weight: 600;
+        }
+
+        /*this is detail box*/
+        .mob3_list {
+            float: left;
+            margin: 10px 10px 10px 10px;
+            width: 360px;
+            height: 300px;
+            font-size: 12.5px;
+
+            padding: 0px 0px 0px 14px;
+            line-height: 1.5;
+            font-size: 13px;
+        }
+
+        /*this is price box*/
+
+        .mobile3_box_price {
+            float: left;
+            margin: 15px 0px;
+            height: 215px;
+            width: 175px;
+        }
+
+        .mob3_bp_b1 {
+            float: left;
+            height: 30px;
+            width: 175px;
+        }
+
+        .mob3_bp_b1_price {
+            float: left;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        .mob3_bp_b1_ficon {
+            float: left;
+            margin: 0px 10px;
+        }
+
+        .mob3_bp_dicsp {
+            float: left;
+            font-size: 14px;
+            text-decoration: line-through;
+            color: #9ba0a3;
+        }
+
+        .mob3_bp_dics {
+            float: left;
+            font-size: 14px;
+            margin: 0px 5px;
+            color: #388d3d;
+        }
+
+        /*this is Mens wear page*/
+        .mbottomwear_box {
+            display: none;
+            float: left;
+            width: 77rem;
+            height: 450px;
+            margin: 10px 9rem 10px;
+            background-color: white;
+        }
+
+        /*this is Mens bottomwer box*/
+        .mbwear_box1,
+        .mbwear_box2,
+        .mbwear_box3,
+        .mbwear_box4 {
+            float: left;
+            width: 308px;
+            height: 450px;
+        }
+
+        .hot_deal {
+            float: left;
+            margin: 0px 23px;
+            width: 50px;
+            height: 13px;
+            background-color: #e6f9ee;
+            color: #4bae60;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 8px;
+            border-radius: 2px;
+        }
+
+        /*this is Mens bottomwer box1*/
+        .mbw_b1_imgbox {
+            float: left;
+            margin: 8px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .mbw_b1_img {
+            margin: 0px 54px;
+            width: 200px;
+        }
+
+        .mbw_b1_heart {
+            position: absolute;
+            margin: 15px -63px;
+            opacity: 85%;
+        }
+
+        .mbw_b1_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 0px 10px 3px 20px;
+            font-size: 14px;
+        }
+
+        .mbw_b1_details {
+            float: left;
+            margin: 0px 36px 0px 20px;
+            font-size: 13px;
+        }
+
+        .mbw_b1_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .mbw_b1_total_price {
+            float: left;
+            margin: 10px 10px 10px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .mbw_b1_dicnt_price {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .mbw_b1_dicnt {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+
+        /*this is Mens bottomwer box2*/
+
+        .mbw_b2_imgbox {
+            float: left;
+            margin: 38px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .mbw_b2_img {
+            float: left;
+            margin: 0px 41px 0px;
+            width: 225px;
+        }
+
+        .mbw_b2_heart {
+            position: absolute;
+            margin: 15px -63px;
+            opacity: 85%;
+        }
+
+        .mbw_b2_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 0px 85px 3px 20px;
+            font-size: 14px;
+        }
+
+        .mbw_b2_details {
+            float: left;
+            margin: 0px 36px 0px 20px;
+            font-size: 13px;
+        }
+
+        .mbw_b2_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .mbw_b2_total_price {
+            float: left;
+            margin: 10px 10px 10px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .mbw_b2_dicnt_price {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .mbw_b2_dicnt {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+
+        /*this is Mens bottomwer box3*/
+
+        .mbw_b3_imgbox {
+            float: left;
+            margin: 8px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .mbw_b3_img {
+            margin: 0px 41px 0px;
+            width: 225px;
+        }
+
+        .mbw_b3_heart {
+            position: absolute;
+            margin: 15px -63px;
+            opacity: 85%;
+        }
+
+        .mbw_b3_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 0px 10px 3px 20px;
+            font-size: 14px;
+        }
+
+        .mbw_b3_details {
+            float: left;
+            margin: 0px 10px 0px 20px;
+            font-size: 13px;
+        }
+
+        .mbw_b3_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .mbw_b3_total_price {
+            float: left;
+            margin: 10px 10px 10px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .mbw_b3_dicnt_price {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .mbw_b3_dicnt {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+
+        /*this is Mens bottomwer box4*/
+
+        .mbw_b4_imgbox {
+            float: left;
+            margin: 38px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .mbw_b4_img {
+            margin: 0px 41px 0px;
+            width: 226px;
+        }
+
+        .mbw_b4_heart {
+            position: absolute;
+            margin: 15px -63px;
+            opacity: 85%;
+        }
+
+        .mbw_b4_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 0px 10px 3px 20px;
+            font-size: 14px;
+        }
+
+        .mbw_b4_details {
+            float: left;
+            margin: 0px 36px 0px 20px;
+            font-size: 13px;
+        }
+
+        .mbw_b4_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .mbw_b4_total_price {
+            float: left;
+            margin: 10px 10px 10px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .mbw_b4_dicnt_price {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .mbw_b4_dicnt {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+
+        /*this is Womens wear page*/
+        .wtopwear_box {
+            display: none;
+            float: left;
+            width: 77rem;
+            height: 450px;
+            margin: 10px 9rem 10px;
+            background-color: white;
+        }
+
+        /*this is Womens topwear box*/
+        .wtwear_box1,
+        .wtwear_box2,
+        .wtwear_box3,
+        .wtwear_box4 {
+            float: left;
+            width: 308px;
+            height: 450px;
+        }
+
+        .hot_deal {
+            float: left;
+            margin: 0px 23px;
+            width: 50px;
+            height: 13px;
+            background-color: #e6f9ee;
+            color: #4bae60;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 8px;
+            border-radius: 2px;
+        }
+
+        /*this is Mens bottomwer box1*/
+        .wtw_b1_imgbox {
+            float: left;
+            margin: 8px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .wtw_b1_img {
+            margin: 0px 41px;
+            width: 225px;
+        }
+
+        .wtw_b1_heart {
+            position: absolute;
+            margin: 15px -63px;
+            opacity: 85%;
+        }
+
+        .wtw_b1_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 0px 10px 3px 20px;
+            font-size: 14px;
+        }
+
+        .wtw_b1_details {
+            float: left;
+            margin: 0px 50px 0px 20px;
+            font-size: 13px;
+        }
+
+        .wtw_b1_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .wtw_b1_total_price {
+            float: left;
+            margin: 10px 10px 10px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .wtw_b1_dicnt_price {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .wtw_b1_dicnt {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+
+        /*this is Womens topwear box2*/
+
+        .wtw_b2_imgbox {
+            float: left;
+            margin: 37px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .wtw_b2_img {
+            float: left;
+            margin: 0px 51px 0px;
+            width: 205px;
+        }
+
+        .wtw_b2_heart {
+            position: absolute;
+            margin: 15px -63px;
+            opacity: 85%;
+        }
+
+        .wtw_b2_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 0px 85px 3px 20px;
+            font-size: 14px;
+        }
+
+        .wtw_b2_details {
+            float: left;
+            margin: 0px 36px 0px 20px;
+            font-size: 13px;
+        }
+
+        .wtw_b2_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .wtw_b2_total_price {
+            float: left;
+            margin: 10px 10px 10px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .wtw_b2_dicnt_price {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .wtw_b2_dicnt {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+
+        /*this is Womens topwear box3*/
+
+        .wtw_b3_imgbox {
+            float: left;
+            margin: 8px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .wtw_b3_img {
+            margin: 0px 41px;
+            width: 225px;
+        }
+
+        .wtw_b3_heart {
+            position: absolute;
+            margin: 15px -63px;
+            opacity: 85%;
+        }
+
+        .wtw_b3_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 0px 10px 3px 20px;
+            font-size: 14px;
+        }
+
+        .wtw_b3_details {
+            float: left;
+            margin: 0px 10px 0px 20px;
+            font-size: 13px;
+        }
+
+        .wtw_b3_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .wtw_b3_total_price {
+            float: left;
+            margin: 10px 10px 10px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .wtw_b3_dicnt_price {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .wtw_b3_dicnt {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+
+        /*this is Womens topwear box4*/
+
+        .wtw_b4_imgbox {
+            float: left;
+            margin: 37px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .wtw_b4_img {
+            margin: 0px 41px;
+            width: 225px;
+        }
+
+        .wtw_b4_heart {
+            position: absolute;
+            margin: 15px -63px;
+            opacity: 85%;
+        }
+
+        .wtw_b4_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 0px 10px 3px 20px;
+            font-size: 14px;
+        }
+
+        .wtw_b4_details {
+            float: left;
+            margin: 0px 36px 0px 20px;
+            font-size: 13px;
+        }
+
+        .wtw_b4_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .wtw_b4_total_price {
+            float: left;
+            margin: 10px 10px 10px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .wtw_b4_dicnt_price {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .wtw_b4_dicnt {
+            float: left;
+            margin: 10px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+        /*this is laptop box*/
+        .laptop_box {
+            display: none;
+            float: left;
+            width: 77rem;
+            height: 855px;
+            outline: 1px solid #eff1f4;
+            margin: 10px 9rem 10px;
+            background-color: white;
+        }
+
+        /*this is laptop box 1*/
+        .laptop_box1 {
+            float: left;
+            width: 77rem;
+            height: 285px;
+            outline: 1px solid #eff1f4;
+        }
+
+        /*this is left side of laptop box1*/
+        .laptop_box1_lside {
+            float: left;
+            width: 235px;
+            height: 270px;
+        }
+
+        .lptp1_img_box {
+            float: left;
+            margin: 15px 0px;
+            width: 235px;
+            height: 215px;
+        }
+
+        .bestseller {
+            position: absolute;
+            width: 80px;
+            height: 15px;
+            background-color: #009f98;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 3px;
+            text-align: center;
+            padding: 3px;
+            margin: 0px 8px;
+        }
+
+        .lptp1_img {
+            float: left;
+            margin: 24px 0px 24px 20px;
+            width: 200px;
+        }
+
+        .lptp1_like_icon {
+            float: left;
+            position: absolute;
+            margin: 0px 0px 0px -10px;
+        }
+
+        .lptp1_compare {
+            float: left;
+            margin: 0px 0px 0px 20px;
+            height: 15px;
+            width: 115px;
+        }
+
+        .lptp1_tick_box {
+            float: left;
+            outline: 1px solid #c9c9c9;
+            height: 15px;
+            width: 15px;
+        }
+
+        .lptp1_compare_text {
+            float: left;
+            margin: 1px 7px;
+            font-size: 12px;
+        }
+
+        /*this is right side of laptop box1*/
+        .lptp_box1_rside {
+            float: left;
+            margin: 0px 60px 0px 0px;
+            width: 540px;
+            height: 270px;
+        }
+
+        .lptp1_head {
+            float: left;
+            font-weight: 600;
+            margin: 15px 0px 5px 10px;
+        }
+
+        .lptp1_rating_box {
+            float: left;
+            margin: 0px 250px 0px 10px;
+            width: 250px;
+            height: 18px;
+        }
+
+        .lptp1_rstar {
+            float: left;
+            background-color: #388e3d;
+            width: 39.5px;
+            height: 18px;
+            border-radius: 3px;
+            margin: 0px 10px 0px 0px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .lptp1_rstar_word {
+            float: left;
+
+            margin: 2px 2px 2px 5px;
+        }
+
+        .lptp1_rstar_icon {
+            float: left;
+            margin: 4px 1px 4px 1px;
+            width: 10px;
+        }
+
+        .lptp1_rwords {
+            float: left;
+            margin: 2px 0px 2px 0px;
+            font-size: 12.5px;
+            color: #949591;
+            font-weight: 600;
+        }
+
+        /*this is detail box*/
+        .lptp1_list {
+            float: left;
+            margin: 10px 10px 10px 10px;
+            width: 360px;
+            height: 300px;
+            font-size: 12.5px;
+
+            padding: 0px 0px 0px 14px;
+            line-height: 1.5;
+            font-size: 13px;
+        }
+
+        /*this is price box*/
+
+        .lptp1_box_price {
+            float: left;
+            margin: 15px 0px;
+            height: 215px;
+            width: 175px;
+        }
+
+        .lptp1_bp_b1 {
+            float: left;
+            height: 30px;
+            width: 175px;
+        }
+
+        .lptp1_bp_b1_price {
+            float: left;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        .lptp1_bp_b1_ficon {
+            float: left;
+            margin: 0px 10px;
+        }
+
+        .lptp1_bp_dicsp {
+            float: left;
+            font-size: 14px;
+            text-decoration: line-through;
+            color: #9ba0a3;
+        }
+
+        .lptp1_bp_dics {
+            float: left;
+            font-size: 14px;
+            margin: 0px 5px;
+            color: #388d3d;
+        }
+
+        /*this is mobile box 2*/
+        .laptop_box2 {
+            float: left;
+            width: 77rem;
+            height: 285px;
+            outline: 1px solid #eff1f4;
+        }
+
+        /*this is left side of mob box2*/
+        .laptop_box2_lside {
+            float: left;
+            width: 235px;
+            height: 270px;
+        }
+
+        .lptp2_img_box {
+            float: left;
+            margin: 15px 0px;
+            width: 235px;
+            height: 215px;
+        }
+
+        .lptp2_img {
+            float: left;
+            margin: 24px 0px 24px 20px;
+            width: 200px;
+        }
+
+        .lptp2_like_icon {
+            float: left;
+            position: absolute;
+            margin: 0px 0px 0px -10px;
+        }
+
+        .lptp2_compare {
+            float: left;
+            margin: 0px 0px 0px 20px;
+            height: 15px;
+            width: 115px;
+        }
+
+        .lptp2_tick_box {
+            float: left;
+            outline: 1px solid #c9c9c9;
+            height: 15px;
+            width: 15px;
+        }
+
+        .lptp2_compare_text {
+            float: left;
+            margin: 1px 7px;
+            font-size: 12px;
+        }
+
+        /*this is right side of laptop box2*/
+        .lptp_box2_rside {
+            float: left;
+            margin: 0px 60px 0px 0px;
+            width: 540px;
+            height: 270px;
+        }
+
+        .lptp2_head {
+            float: left;
+            font-weight: 600;
+            margin: 15px 0px 5px 10px;
+        }
+
+        .lptp2_rating_box {
+            float: left;
+            margin: 0px 250px 0px 10px;
+            width: 250px;
+            height: 18px;
+        }
+
+        .lptp2_rstar {
+            float: left;
+            background-color: #388e3d;
+            width: 39.5px;
+            height: 18px;
+            border-radius: 3px;
+            margin: 0px 10px 0px 0px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .lptp2_rstar_word {
+            float: left;
+
+            margin: 2px 2px 2px 5px;
+        }
+
+        .lptp2_rstar_icon {
+            float: left;
+            margin: 4px 1px 4px 1px;
+            width: 10px;
+        }
+
+        .lptp2_rwords {
+            float: left;
+            margin: 2px 0px 2px 0px;
+            font-size: 12.5px;
+            color: #949591;
+            font-weight: 600;
+        }
+
+        /*this is detail box*/
+        .lptp2_list {
+            float: left;
+            margin: 10px 10px 10px 10px;
+            width: 360px;
+            height: 300px;
+            font-size: 12.5px;
+
+            padding: 0px 0px 0px 14px;
+            line-height: 1.5;
+            font-size: 13px;
+        }
+
+        /*this is price box*/
+
+        .lptp2_box_price {
+            float: left;
+            margin: 15px 0px;
+            height: 215px;
+            width: 175px;
+        }
+
+        .lptp2_bp_b1 {
+            float: left;
+            height: 30px;
+            width: 175px;
+        }
+
+        .lptp2_bp_b1_price {
+            float: left;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        .lptp2_bp_b1_ficon {
+            float: left;
+            margin: 0px 10px;
+        }
+
+        .lptp2_bp_dicsp {
+            float: left;
+            font-size: 14px;
+            text-decoration: line-through;
+            color: #9ba0a3;
+        }
+
+        .lptp2_bp_dics {
+            float: left;
+            font-size: 14px;
+            margin: 0px 5px;
+            color: #388d3d;
+        }
+
+
+        /*this is  box 3*/
+        .laptop_box3 {
+            float: left;
+            width: 77rem;
+            height: 285px;
+            outline: 1px solid #eff1f4;
+        }
+
+        /*this is left side of laptop box3*/
+        .laptop_box3_lside {
+            float: left;
+            width: 235px;
+            height: 270px;
+        }
+
+        .lptp3_img_box {
+            float: left;
+            margin: 15px 0px;
+            width: 235px;
+            height: 215px;
+        }
+
+        .bestseller {
+            position: absolute;
+            width: 80px;
+            height: 15px;
+            background-color: #009f98;
+            color: white;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 3px;
+            text-align: center;
+            padding: 3px;
+            margin: 0px 8px;
+        }
+
+        .lptp3_img {
+            float: left;
+            margin: 24px 0px 24px 20px;
+            width: 200px;
+        }
+
+        .lptp3_like_icon {
+            float: left;
+            position: absolute;
+            margin: 0px 0px 0px -10px;
+        }
+
+        .lptp3_compare {
+            float: left;
+            margin: 0px 0px 0px 20px;
+            height: 15px;
+            width: 115px;
+        }
+
+        .lptp3_tick_box {
+            float: left;
+            outline: 1px solid #c9c9c9;
+            height: 15px;
+            width: 15px;
+        }
+
+        .lptp3_compare_text {
+            float: left;
+            margin: 1px 7px;
+            font-size: 12px;
+        }
+
+        /*this is right side of mob box3*/
+        .lptp_box3_rside {
+            float: left;
+            margin: 0px 60px 0px 0px;
+            width: 540px;
+            height: 270px;
+        }
+
+        .lptp3_head {
+            float: left;
+            font-weight: 600;
+            margin: 15px 0px 5px 10px;
+        }
+
+        .lptp3_rating_box {
+            float: left;
+            margin: 0px 250px 0px 10px;
+            width: 250px;
+            height: 18px;
+        }
+
+        .lptp3_rstar {
+            float: left;
+            background-color: #388e3d;
+            width: 39.5px;
+            height: 18px;
+            border-radius: 3px;
+            margin: 0px 10px 0px 0px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .lptp3_rstar_word {
+            float: left;
+
+            margin: 2px 2px 2px 5px;
+        }
+
+        .lptp3_rstar_icon {
+            float: left;
+            margin: 4px 1px 4px 1px;
+            width: 10px;
+        }
+
+        .lptp3_rwords {
+            float: left;
+            margin: 2px 0px 2px 0px;
+            font-size: 12.5px;
+            color: #949591;
+            font-weight: 600;
+        }
+
+        /*this is detail box*/
+        .lptp3_list {
+            float: left;
+            margin: 10px 10px 10px 10px;
+            width: 360px;
+            height: 300px;
+            font-size: 12.5px;
+
+            padding: 0px 0px 0px 14px;
+            line-height: 1.5;
+            font-size: 13px;
+        }
+
+        /*this is price box*/
+
+        .lptp3_box_price {
+            float: left;
+            margin: 15px 0px;
+            height: 215px;
+            width: 175px;
+        }
+
+        .lptp3_bp_b1 {
+            float: left;
+            height: 30px;
+            width: 175px;
+        }
+
+        .lptp3_bp_b1_price {
+            float: left;
+            font-weight: 600;
+            font-size: 20px;
+        }
+
+        .lptp3_bp_b1_ficon {
+            float: left;
+            margin: 0px 10px;
+        }
+
+        .lptp3_bp_dicsp {
+            float: left;
+            font-size: 14px;
+            text-decoration: line-through;
+            color: #9ba0a3;
+        }
+
+        .lptp3_bp_dics {
+            float: left;
+            font-size: 14px;
+            margin: 0px 5px;
+            color: #388d3d;
+        }
+
+        /*this is furniture wear page*/
+        .frntre_box {
+            display: none;
+            float: left;
+            width: 77rem;
+            height: 455px;
+            margin: 10px 9rem 10px;
+            background-color: white;
+        }
+
+        /*this is furniture box*/
+        .frntre_box1,
+        .frntre_box2,
+        .frntre_box3,
+        .frntre_box4 {
+            float: left;
+            width: 308px;
+            height: 455px;
+        }
+
+        .hot_deal {
+            float: left;
+            margin: 0px 23px;
+            width: 50px;
+            height: 13px;
+            background-color: #e6f9ee;
+            color: #4bae60;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 8px;
+            border-radius: 2px;
+        }
+
+        /*this is furniture bottomwer box1*/
+        .frntre_b1_imgbox {
+            float: left;
+            margin: 8px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .frntre_b1_img {
+            margin: 20px 13.5px 20px 17.5px;
+            width: 277px;
+        }
+
+        .frntre_b1_heart {
+            position: absolute;
+            margin: 30px -40px;
+            opacity: 85%;
+        }
+
+        .frntre_b1_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 8px 125px 3px 20px;
+            font-size: 11.5px;
+        }
+
+        .frntre_b1_details {
+            float: left;
+            margin: 0px 50px 0px 20px;
+            font-size: 13px;
+        }
+
+        .frntre_b1_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .frntre_b1_total_price {
+            float: left;
+            margin: 2px 10px 8px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .frntre_b1_dicnt_price {
+            float: left;
+            margin: 3px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .frntre_b1_dicnt {
+            float: left;
+            margin: 3px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+
+        /*this is furniture box2*/
+
+        .frntre_b2_imgbox {
+            float: left;
+            margin: 37px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .frntre_b2_img {
+            float: left;
+            margin: 20px 13.5px 20px 17.5px;
+            width: 277px;
+        }
+
+        .frntre_b2_heart {
+            position: absolute;
+            margin: 30px -40px;
+            opacity: 85%;
+        }
+
+        .frntre_b2_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 8px 125px 3px 20px;
+            font-size: 11.5px;
+        }
+
+        .frntre_b2_details {
+            float: left;
+            margin: 0px 36px 0px 20px;
+            font-size: 13px;
+        }
+
+        .frntre_b2_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .frntre_b2_total_price {
+            float: left;
+            margin: 2px 10px 8px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .frntre_b2_dicnt_price {
+            float: left;
+            margin: 3px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .frntre_b2_dicnt {
+            float: left;
+            margin: 3px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+
+        /*this is furniture box3*/
+
+        .frntre_b3_imgbox {
+            float: left;
+            margin: 8px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .frntre_b3_img {
+            margin: 20px 13.5px 20px 17.5px;
+            width: 277px;
+        }
+
+        .frntre_b3_heart {
+            position: absolute;
+            margin: 30px -40px;
+            opacity: 85%;
+        }
+
+        .frntre_b3_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 8px 125px 3px 20px;
+            font-size: 11.5px;
+        }
+
+        .frntre_b3_details {
+            float: left;
+            margin: 0px 10px 0px 20px;
+            font-size: 13px;
+        }
+
+        .frntre_b3_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .frntre_b3_total_price {
+            float: left;
+            margin: 2px 10px 8px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .frntre_b3_dicnt_price {
+            float: left;
+            margin: 3px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .frntre_b3_dicnt {
+            float: left;
+            margin: 3px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+
+        /*this is furniture box4*/
+
+        .frntre_b4_imgbox {
+            float: left;
+            margin: 37px 0px 16px;
+            width: 308px;
+            height: 300px;
+        }
+
+        .frntre_b4_img {
+            margin: 20px 13.5px 20px 17.5px;
+            width: 257px;
+        }
+
+        .frntre_b4_heart {
+            position: absolute;
+            margin: 30px -40px;
+            opacity: 85%;
+        }
+
+        .frntre_b4_name {
+            float: left;
+            color: #8c8c8c;
+            margin: 8px 125px 3px 20px;
+            font-size: 11.5px;
+        }
+
+        .frntre_b4_details {
+            float: left;
+            margin: 0px 36px 0px 20px;
+            font-size: 13px;
+        }
+
+
+        .frntre_rating_box {
+            float: left;
+            margin: 4px 35px 2px 20px;
+            width: 250px;
+            height: 18px;
+        }
+
+        .frntre_rstar {
+            float: left;
+            background-color: #388e3d;
+            width: 39.5px;
+            height: 18px;
+            border-radius: 3px;
+            margin: 0px 10px 0px 0px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .frntre_rstar_word {
+            float: left;
+
+            margin: 2px 2px 2px 5px;
+        }
+
+        .frntre_rstar_icon {
+            float: left;
+            margin: 4px 1px 4px 1px;
+            width: 10px;
+        }
+
+        .frntre_rwords {
+            float: left;
+            margin: 2px 0px 2px 0px;
+            font-size: 12.5px;
+            color: #949591;
+            font-weight: 600;
+        }
+
+        .frntre_b4_price {
+            float: left;
+            font-size: 13px;
+        }
+
+        .frntre_b4_total_price {
+            float: left;
+            margin: 2px 10px 8px 20px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .frntre_b4_dicnt_price {
+            float: left;
+            margin: 3px 10px 10px 0px;
+            text-decoration: line-through;
+            color: #8c8c8c;
+        }
+
+        .frntre_b4_dicnt {
+            float: left;
+            margin: 3px 10px 10px 0px;
+            color: #4bae60;
+            font-weight: 600;
+        }
+
+        /*mobile page 2*/
+        .mobile_page2 {
+            display: none;
+            float: left;
+            width: 85.45rem;
+            height: 600px;
+            margin: 10px 4.8rem 10px;
+            background-color: white;
+        }
+
+        /*this is left side of mobile page 2*/
+        .mobp2_ls {
+            float: left;
+            margin: 15px 25px 15px 15px;
+            outline: 1.5px solid #f1f2f4;
+            width: 528px;
+            height: 450px;
+        }
+
+        .mobp2_ls_heart_crcle {
+            position: absolute;
+            width: 34px;
+            height: 34px;
+            border-radius: 22px;
+            box-shadow: 0px 0px 2px 2.5px #f2f2f2;
+            margin: 15px 0px 0px 29.8rem;
+        }
+
+        .mobp2_ls_heart {
+            margin: 9px;
+        }
+
+        .mobp2_ls_img {
+            float: left;
+            margin: 17px 120px;
+            width: 54.65%;
+        }
+
+        /*this is right side of mobile page 2*/
+        .mobp2_rs {
+            float: left;
+            margin: 15px 0px 15px 15px;
+            width: 783px;
+            height: 500px;
+        }
+
+        .mobp2_rs_rbox {
+            float: left;
+            margin: 10px 433px 2px 0px;
+            width: 350px;
+            height: 18px;
+        }
+
+        .mobp2_rs_line2_rstar {
+            float: left;
+            background-color: #388e3d;
+            width: 39.5px;
+            height: 18px;
+            border-radius: 3px;
+            margin: 0px 10px 0px 0px;
+            font-size: 12px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .mobp2_rs_line2_word {
+            float: left;
+
+            margin: 2px 2px 2px 5px;
+        }
+
+        .mobp2_rs_line2_icon {
+            float: left;
+            margin: 4px 1px 4px 1px;
+            width: 10px;
+        }
+
+        .mobp2_rs_line2_rwords {
+            float: left;
+            margin: 2px 0px 2px 0px;
+            font-size: 12.5px;
+            color: #949591;
+            font-weight: 600;
+        }
+
+        .mobp2_rs_line2_faicon {
+            margin: -3px 14px;
+        }
+
+        .mobp2_rs_line3 {
+            float: left;
+            color: #388e3d;
+            margin: 10px 674px 10px 0px;
+            font-size: 13.5px;
+            font-weight: 600;
+        }
+
+        .mobp2_rs_line4 {
+            float: left;
+            margin: 0px 525px 0px 0px
+        }
+
+        .mobp2_rs_line4_wrd1 {
+            float: left;
+            font-weight: 600;
+            font-size: 25px;
+        }
+
+        .mobp2_rs_line4_wrd2 {
+            float: left;
+            text-decoration: line-through;
+            color: #8c8d8d;
+            margin: 6px 10px;
+        }
+
+        .mobp2_rs_line4_wrd3 {
+            float: left;
+            color: #388e3d;
+            font-weight: 600;
+            margin: 6px 0px;
+        }
+
+        .mobp2_rs_line5 {
+            float: left;
+            margin: 10px 337px 10px 0px;
+        }
+
+        .mobp2_rs_line5_heading {
+            float: left;
+            font-size: 15px;
+            color: #949591;
+        }
+
+        .mobp2_rs_line5_heading_lists {
+            float: left;
+            color: #3c3a34;
+            font-size: 14px;
+            margin: 0px 0px;
+            padding-left: 55px;
+        }
+
+        .mobp2_rs_line6 {
+            float: left;
+        }
+
+        .mobp2_rs_line6_heading {
+            float: left;
+            font-size: 15px;
+            color: #949591;
+        }
+
+        .mobp2_rs_line6_para {
+            float: left;
+            width: 600px;
+            margin: 0px 0px 10px 25px;
+            color: #3c3a34;
+            font-size: 14px;
+        }
+
+
+        .button_box {
+            position: absolute;
+            margin: 30rem 0px 0px 15px;
+            width: 528px;
+            height: 60px;
+        }
+
+        .add_to_cart {
+            float: left;
+            margin: 0px 10px 0px 0px;
+            width: 219px;
+            height: 21px;
+            background-color: #ff9f00;
+            border-radius: 2px;
+            text-align: center;
+            padding: 20px;
+            font-size: 19px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .buy_now {
+            float: left;
+            width: 219px;
+            height: 21px;
+            background-color: #fb641b;
+            border-radius: 2px;
+            text-align: center;
+            padding: 20px;
+            font-size: 19px;
+            font-weight: 600;
+            color: white;
+        }
+
+        /*add to cart page*/
+
+        .add_to_cart_page {
+            display: none;
+            float: left;
+            height: 490px;
+            width: 100%;
+            outline: 1px solid #dfdfe2;
+        }
+
+        /*left side box*/
+
+        .atc_leftside_box {
+            float: left;
+            margin: 25px 0px 0px 9rem;
+            height: 363px;
+            width: 865px;
+            box-shadow: 0px 0px 2px 1px #cacbcc;
+            border-radius: 2px;
+        }
+
+        .atc_lf_address_box {
+            float: left;
+            outline: 1px solid #eaecef;
+            height: 58px;
+            width: 100%;
+            background-color: white;
+            font-size: 13.5px;
+        }
+
+        .atc_lf_adrs_wrd1 {
+            float: left;
+            margin: 21px 32.2rem 21px 17px;
+        }
+
+        .atc_lf_adrs_wrd2 {
+            float: left;
+            margin: 12px 0px;
+            padding: 9px 0px;
+            width: 175px;
+            outline: 1px solid #e4e4e4;
+            color: #2873f0;
+            text-align: center;
+            border-radius: 2px;
+        }
+
+        .atc_lf_cartprdct_box {
+            float: left;
+            margin: 11px 0px 0px 0px;
+            outline: 1px solid #eaecef;
+            height: 210px;
+            width: 100%;
+            background-color: white;
+        }
+
+        .atc_lf_cb1 {
+            float: left;
+            margin: 23px 10px 20px 0px;
+            width: 590px;
+            height: 110px;
+        }
+
+        .atc_lf_cb1_leftside {
+            float: left;
+            margin: 0px 25px;
+            width: 110px;
+            height: 110px;
+        }
+
+        .atc_lf_cb1_ls_img {
+            float: left;
+            width: 110px;
+            height: 110px;
+        }
+
+        .atc_lf_cb1_rightside {
+            float: left;
+            width: 420px;
+            height: 110px;
+        }
+
+        .atc_lf_cb1_rs_pname {
+            float: left;
+            font-size: 15px;
+        }
+
+        .atc_lf_cb1_rs_pnum {
+            float: left;
+            width: 100%;
+            font-size: 13px;
+            margin: 5px 0px 10px;
+            color: #9b9da3;
+        }
+
+        .atc_lf_cb1_rs_sellername {
+            float: left;
+            width: 100%;
+            font-size: 13px;
+            color: #9b9da3;
+        }
+
+        .atc_lf_cb1_rs_sm_img {
+            width: 50px;
+            margin: -3px 0px;
+        }
+
+        .atc_lf_cb1_rs_price {
+            float: left;
+            margin: 0px 0px 0px 0px;
+            width: 100%;
+        }
+
+        .atc_lf_cb1_rs_lessprice {
+            float: left;
+            font-size: 14px;
+            margin: 8.4px 0px 0px;
+            text-decoration: line-through;
+            color: #8c8d8d;
+        }
+
+        .atc_lf_cb1_rs_discountprice {
+            float: left;
+            font-size: 17px;
+            margin: 6px 10px;
+        }
+
+        .atc_lf_cb1_rs_discount {
+            float: left;
+            color: #388e3d;
+            font-weight: 600;
+            margin: 9.3px 0px;
+            font-size: 14px;
+        }
+
+        .atc_lf_cb1_rs_discount_sign {
+            margin: -2px 0px;
+        }
+
+        .atc_lf_cb2 {
+            float: left;
+            font-size: 13.5px;
+            margin: 23px 0px 20px 0px;
+            width: 265px;
+            height: 110px;
+        }
+
+        .atc_lf_cb2_dtime {
+            float: left;
+        }
+
+        .atc_lf_cb2_dlvrychrge {
+            float: left;
+            color: #8c8d8d;
+        }
+
+        .atc_lf_cb2_dlvryfree {
+            float: left;
+            color: #388d3d;
+        }
+
+        .atc_lf_cb3 {
+            float: left;
+            width: 400px;
+            height: 30px;
+        }
+
+        .atc_lf_cb3_box1 {
+            float: left;
+            padding: 4px 0px;
+            margin: 0px 0px 0px 25px;
+            text-align: center;
+            width: 27px;
+            border-radius: 13px;
+            outline: 1px solid #cacaca;
+        }
+
+        .atc_lf_cb3_box2 {
+            float: left;
+            text-align: center;
+            padding: 4px 0px;
+            margin: 0px 6px;
+            width: 45px;
+            outline: 1px solid #cacaca;
+
+        }
+
+        .atc_lf_cb3_box3 {
+            float: left;
+            padding: 4px 0px;
+            margin: 0px 0px;
+            text-align: center;
+            width: 27px;
+            border-radius: 13px;
+            outline: 1px solid #cacaca;
+        }
+
+        .atc_lf_cb3_word1 {
+            float: left;
+            margin: 6px 20px 6px 20px;
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .atc_lf_cb3_word2 {
+            float: left;
+            font-size: 15px;
+            margin: 6px 0px;
+            font-weight: 500;
+        }
+
+
+        .atc_lf_phbox {
+            float: left;
+            height: 83px;
+            width: 100%;
+            background-color: white;
+            border-radius: 2px;
+            box-shadow: 0px -3px 7px 1px #efefefcc;
+        }
+
+        .atc_lf_button {
+            float: left;
+            margin: 17px 0px 17px 37rem;
+            background-color: #fb641b;
+            color: white;
+            width: 220px;
+            text-align: center;
+            padding: 16px;
+            border-radius: 2px;
+            font-size: 15px;
+            font-weight: 600;
+
+        }
+
+        /*right side box*/
+
+        .atc_rightside_box {
+            float: left;
+            margin: 25px 0px 0px 17px;
+            height: 345px;
+            width: 363px;
+            box-shadow: 0px 1px 1px 0px #cacbcc;
+            border-radius: 2px;
+            background-color: white;
+        }
+
+        .atc_rb_pricedtls {
+            float: left;
+            width: 100%;
+            height: 16px;
+            outline: 2px solid #f6f6f6;
+            font-size: 15px;
+            color: #858a91;
+            font-weight: 600;
+            padding: 14px 0px 14px 30px;
+        }
+
+        .atc_rb_price,
+        .atc_rb_discnt,
+        .atc_rb_pltfrm_fee,
+        .atc_rb_dlvry,
+        .atc_rb_saving {
+            float: left;
+            width: 91.5%;
+            padding: 14px 0px 15px 30px;
+        }
+
+        .atc_rb_price_wrd1 {
+            float: left;
+        }
+
+        .atc_rb_price_wrd2 {
+            float: left;
+            margin: 0px 27px 0px 141px;
+        }
+
+        .atc_rb_discnt_wrd1 {
+            float: left;
+        }
+
+        .atc_rb_discnt_wrd2 {
+            float: left;
+            color: #559655;
+            margin: 0px 27px 0px 181px;
+        }
+
+        .atc_rb_pltfrm_fee_wrd1 {
+            float: left;
+        }
+
+        .atc_rb_pltfrm_fee_wrd2 {
+            float: left;
+            margin: 0px 27px 0px 173px;
+        }
+
+        .atc_rb_dlvry_wrd1 {
+            float: left;
+        }
+
+        .atc_rb_dlvry_wrd2 {
+            float: left;
+            margin: 0px 5px 0px 101px;
+            color: #858a91;
+            text-decoration: line-through;
+        }
+
+        .atc_rb_dlvry_wrd3 {
+            float: left;
+            margin: 0px 27px 0px 0px;
+            color: #559655;
+        }
+
+        .atc_rb_total_amnt {
+            float: left;
+            width: 85%;
+            margin: 0px 27px;
+            border-top-style: dotted;
+            border-bottom-style: dotted;
+            padding: 20px 0px 20px 0px;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .atc_rb_total_amnt_wrd1 {
+            float: left;
+        }
+
+        .atc_rb_total_amnt_wrd2 {
+            float: left;
+            margin: 0px 0px 0px 136px;
+        }
+
+        .atc_rb_saving {
+            float: left;
+            color: #559655;
+            font-weight: 600;
+        }
+
+        .atc_rb_saving_wrd1 {
+            float: left;
+        }
+
+        .atc_rb_saving_wrd2 {
+            float: left;
+        }
+
+        .atc_rb_saving_wrd3 {
+            float: left;
+        }
+
+
+        /*this is Product details page*/
+
+        .product_details {
+            float: left;
+            display: none;
+            margin: 20px 7.35rem;
+            width: 1300px;
+            height: 600px;
+            background-color: white;
+            box-shadow: 0px 0px 2px 1px #cacbcc;
+        }
+
+        .pd_heading {
+            float: left;
+            width: 100%;
+            font-size: 22px;
+            font-weight: 600;
+            padding: 10px 0px;
+            text-align: center;
+            color: white;
+            background-color: #2873f0;
+        }
+
+        .pd_line1,
+        .pd_line2,
+        .pd_line3,
+        .pd_line4 {
+            float: left;
+            width: 100%;
+            height: 45px;
+            margin: 20px 0px 0px 0px;
+        }
+
+        .pd_line1 {
+            margin: 60px 0px 0px 0px;
+        }
+
+        .pd_line1_wrd1,
+        .pd_line2_wrd1,
+        .pd_line3_wrd1,
+        .pd_line4_wrd1 {
+            float: left;
+            text-align: center;
+            margin: 0px 50px 0px 50px;
+            width: 200px;
+            padding: 14px 0px;
+            font-weight: 600;
+        }
+
+        .pd_line1_wrd2,
+        .pd_line2_wrd2,
+        .pd_line3_wrd2,
+        .pd_line4_wrd2 {
+            float: left;
+            width: 920px;
+            height: 45px;
+            font-size: 16px;
+            margin: 0px 50px 0px 0px;
+            padding: 0px 10px;
+            box-shadow: 0px 0.5px 2px .5px #cacbcc;
+        }
+
+        .pd_checkout_button {
+            float: left;
+            width: 220px;
+            margin: 50px 32.75rem;
+            background-color: #fb641b;
+            color: white;
+            text-align: center;
+            padding: 16px;
+            border-radius: 2px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+
+
+        /*this is invoice details page*/
+
+        .invoice_page {
+            display: none;
+            float: left;
+            margin: 20px 14.55rem;
+            width: 1070px;
+            height: 600px;
+            background-color: white;
+            box-shadow: 0px 0px 2px 1px #cacbcc;
+        }
+
+        .ip_heading {
+            float: left;
+            width: 100%;
+            font-size: 22px;
+            font-weight: 600;
+            padding: 10px 0px;
+            text-align: center;
+            color: white;
+            background-color: #2873f0;
+        }
+
+        .ip_line1,
+        .ip_line2,
+        .ip_line3,
+        .ip_line4,
+        .ip_line5,
+        .ip_line6,
+        .ip_line7,
+        .ip_line8 {
+            float: left;
+            width: 100%;
+            height: 45px;
+            margin: 5px 0px 0px 0px;
+        }
+
+        .ip_line1 {
+            margin: 60px 0px 0px 0px;
+        }
+
+        .ip_line1_wrd1,
+        .ip_line2_wrd1,
+        .ip_line3_wrd1,
+        .ip_line4_wrd1,
+        .ip_line5_wrd1,
+        .ip_line6_wrd1,
+        .ip_line7_wrd1,
+        .ip_line8_wrd1 {
+            float: left;
+            text-align: center;
+            margin: 0px 5px 0px 50px;
+            width: 60px;
+            padding: 14px 0px;
+            font-weight: 600;
+            outline: 1px solid black;
+            box-shadow: 0px 0.5px 2px .5px #cacbcc;
+        }
+
+        .ip_line1_wrd2,
+        .ip_line2_wrd2,
+        .ip_line3_wrd2,
+        .ip_line4_wrd2,
+        .ip_line5_wrd2,
+        .ip_line6_wrd2,
+        .ip_line7_wrd2,
+        .ip_line8_wrd2 {
+            float: left;
+            width: 150px;
+            margin: 0px 5px 0px 0px;
+            padding: 14px 0px;
+            outline: 1px solid black;
+            text-align: center;
+        }
+
+
+        .ip_line1_wrd3,
+        .ip_line2_wrd3,
+        .ip_line3_wrd3,
+        .ip_line4_wrd3,
+        .ip_line5_wrd3,
+        .ip_line6_wrd3,
+        .ip_line7_wrd3,
+        .ip_line8_wrd3 {
+            float: left;
+            width: 730px;
+            height: 18px;
+            padding: 14px 10px;
+            font-size: 18px;
+            margin: 0px 50px 0px 0px;
+            outline: 1px solid black;
+        }
