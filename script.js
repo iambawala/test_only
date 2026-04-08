@@ -10,7 +10,7 @@ function showMainPage(boxId) {
     }
 }
 
-
+ 
 // Collection
 function collection() {
     document.getElementById("fashion_cllctn").style.display = "block";
@@ -39,108 +39,84 @@ function furnitures() {
 }
 
 
-// Product Detail Page
-function product_detail_page2(pageid, pname, price, discount_price, discount, star_rating, rating, image) {
 
-    document.getElementById(pageid).style.display = "none";
-    document.getElementById("mobile_page2").style.display = "block";
+        function product_detail_page2(pageid, pname, price, discount_price, discount, star_rating, rating, image) {
 
-    document.getElementById("mobp2_ls_img").src = image;
-    document.getElementById("mobp2_rs_name").innerHTML = pname;
-    document.getElementById("mobp2_rs_line4_wrd1_total_price").innerHTML = price;
-    document.getElementById("mobp2_rs_line4_wrd2_dicnt_price").innerHTML = discount_price;
-    document.getElementById("mobp2_rs_line4_wrd3_dicnt").innerHTML = discount;
-    document.getElementById("mobp2_rs_line2_word").innerHTML = star_rating;
-    document.getElementById("mobp2_rs_line2_rwords").innerHTML = rating;
+            document.getElementById(pageid).style.display = "none";
+            document.getElementById("mobile_page2").style.display = "block";
 
-    document.getElementById("atc_lf_cb1_ls_img").src = image;
-    document.getElementById("atc_lf_cb1_rs_pname").innerHTML = pname;
-    document.getElementById("atc_lf_cb1_rs_lessprice").innerHTML = discount_price;
-    document.getElementById("atc_lf_cb1_rs_discountprice").innerHTML = price;
-    document.getElementById("atc_lf_cb1_rs_discount").innerHTML = discount;
+            document.getElementById("mobp2_ls_img").src = image;
+            document.getElementById("mobp2_rs_name").innerHTML = pname;
+            document.getElementById("mobp2_rs_line4_wrd1_total_price").innerHTML = price;
+            document.getElementById("mobp2_rs_line4_wrd2_dicnt_price").innerHTML = discount_price;
+            document.getElementById("mobp2_rs_line4_wrd3_dicnt").innerHTML = discount;
+            document.getElementById("mobp2_rs_line2_word").innerHTML = star_rating;
+            document.getElementById("mobp2_rs_line2_rwords").innerHTML = rating;
 
-    document.getElementById("atc_rb_price_wrd2").innerHTML = discount_price;
-    document.getElementById("atc_rb_discnt_wrd2").innerHTML =
-        parseInt(discount_price - price);
-
-    var price_calc =
-        parseInt(discount_price - price);
-
-    document.getElementById("atc_rb_total_amnt_wrd2").innerHTML =
-        parseInt(price_calc - 3);
-
-    document.getElementById("atc_rb_saving_wrd2").innerHTML =
-        parseInt(
-            document.getElementById("atc_rb_discnt_wrd2").innerHTML -
-            document.getElementById("atc_rb_pltfrm_fee_wrd2").innerHTML
-        );
-
-    document.getElementById("ip_line2_wrd3").innerHTML = pname;
-    document.getElementById("ip_line6_wrd3").innerHTML = discount_price;
-    document.getElementById("ip_line7_wrd3").innerHTML =
-        parseInt(discount_price - price);
-    document.getElementById("ip_line8_wrd3").innerHTML = price;
-}
+            document.getElementById("atc_lf_cb1_ls_img").src = image;
+            document.getElementById("atc_lf_cb1_rs_pname").innerHTML = pname;
+            document.getElementById("atc_lf_cb1_rs_lessprice").innerHTML = discount_price;
+            document.getElementById("atc_lf_cb1_rs_discountprice").innerHTML = price;
+            document.getElementById("atc_lf_cb1_rs_discount").innerHTML = discount;
 
 
-// Cart Page
-function cart() {
-    document.getElementById("mobile_page2").style.display = "none";
-    document.getElementById("add_to_cart_page").style.display = "block";
-}
+            document.getElementById("atc_rb_price_wrd2").innerHTML = discount_price;
+            document.getElementById("atc_rb_discnt_wrd2").innerHTML = parseInt(discount_price - price);
+
+            var price = parseInt(document.getElementById("atc_rb_price_wrd2").innerHTML - document.getElementById("atc_rb_discnt_wrd2").innerHTML);
+            document.getElementById("atc_rb_total_amnt_wrd2").innerHTML = parseInt(price + 3);
+
+            document.getElementById("atc_rb_saving_wrd2").innerHTML = parseInt(document.getElementById("atc_rb_discnt_wrd2").innerHTML - document.getElementById("atc_rb_pltfrm_fee_wrd2").innerHTML)
 
 
-// Add Quantity
-function add() {
+            document.getElementById("ip_line2_wrd3").innerHTML = pname;
+            document.getElementById("ip_line6_wrd3").innerHTML = discount_price;
+            document.getElementById("ip_line7_wrd3").innerHTML = parseInt(discount_price - price);
+            document.getElementById("ip_line8_wrd3").innerHTML = price;
 
-    var oldqty =
-        parseInt(document.getElementById("atc_lf_cb3_box2").innerHTML);
-
-    document.getElementById("atc_lf_cb3_box2").innerHTML =
-        oldqty + 1;
-}
+        }
 
 
-// Subtract Quantity
-function subtract() {
+        function cart() {
+            document.getElementById("mobile_page2").style.display = "none";
+            document.getElementById("add_to_cart_page").style.display = "block";
 
-    var oldqty =
-        parseInt(document.getElementById("atc_lf_cb3_box2").innerHTML);
+        }
 
-    if (oldqty > 1) {
-        document.getElementById("atc_lf_cb3_box2").innerHTML =
-            oldqty - 1;
-    }
-}
+        /*this is add or less cart function*/
+        function add() {
+            var oldqty =  parseInt( document.getElementById("atc_lf_cb3_box2").innerHTML);
+           var  addqty = oldqty+1; 
 
+           document.getElementById("atc_lf_cb3_box2").innerHTML=addqty;
 
-// Details Page
-function details() {
+        }
 
-    showMainPage();
+        function subtract() {
+            var oldqty =  parseInt( document.getElementById("atc_lf_cb3_box2").innerHTML);
+           var  addqty = oldqty-1; 
 
-    document.getElementById("add_to_cart_page").style.display = "none";
-    document.getElementById("product_details").style.display = "block";
-}
+           document.getElementById("atc_lf_cb3_box2").innerHTML=addqty;
+        }
 
+        function details() {
+            document.getElementById("index_page").style.display = "none";
+            document.getElementById("mobiles_page").style.display = "block";
+            document.getElementById("mp_nav_bar").style.display = "block";
+            document.getElementById("add_to_cart_page").style.display = "none";
+            document.getElementById("product_details").style.display = "block";
+        }
 
-// Invoice Page
-function invoice() {
+        function invoice() {
+            document.getElementById("index_page").style.display = "none";
+            document.getElementById("mobiles_page").style.display = "block";
+            document.getElementById("mp_nav_bar").style.display = "block";
+            document.getElementById("product_details").style.display = "none";
+            document.getElementById("invoice_page").style.display = "block";
 
-    showMainPage();
-
-    document.getElementById("product_details").style.display = "none";
-    document.getElementById("invoice_page").style.display = "block";
-
-    document.getElementById("ip_line1_wrd3").innerHTML =
-        document.getElementById("pd_line1_wrd2").value;
-
-    document.getElementById("ip_line3_wrd3").innerHTML =
-        document.getElementById("pd_line2_wrd2").value;
-
-    document.getElementById("ip_line4_wrd3").innerHTML =
-        document.getElementById("pd_line3_wrd2").value;
-
-    document.getElementById("ip_line5_wrd3").innerHTML =
-        document.getElementById("pd_line4_wrd2").value;
-}
+            
+            document.getElementById("ip_line1_wrd3").innerHTML = document.getElementById("pd_line1_wrd2").value;
+            document.getElementById("ip_line3_wrd3").innerHTML = document.getElementById("pd_line2_wrd2").value;
+            document.getElementById("ip_line4_wrd3").innerHTML = document.getElementById("pd_line3_wrd2").value;
+            document.getElementById("ip_line5_wrd3").innerHTML = document.getElementById("pd_line4_wrd2").value;
+        }
