@@ -17,7 +17,7 @@ function collection() {
 }
 
 
-// Categories (ab sirf 1 line me kaam)
+// Categories (ab sirf 1 line me kaam) // you click on products's catagory
 function mobiles() {
     showMainPage("mobile_box");
 }
@@ -39,6 +39,9 @@ function furnitures() {
 }
 
 
+
+
+// when you click on product
 
         function product_detail_page2(pageid, pname, price, discount_price, discount, star_rating, rating, image) {
 
@@ -71,12 +74,12 @@ function furnitures() {
 
             document.getElementById("ip_line2_wrd3").innerHTML = pname;
             document.getElementById("ip_line6_wrd3").innerHTML = discount_price;
-            document.getElementById("ip_line7_wrd3").innerHTML = parseInt(discount_price - price);
+            document.getElementById("ip_line7_wrd3").innerHTML = parseInt(discount_price + price);
             document.getElementById("ip_line8_wrd3").innerHTML = price;
 
         }
 
-
+// when u click on add to cart
         function cart() {
             document.getElementById("mobile_page2").style.display = "none";
             document.getElementById("add_to_cart_page").style.display = "block";
